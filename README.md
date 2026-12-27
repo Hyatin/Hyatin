@@ -29,7 +29,7 @@ My interests extend beyond implementation to system architecture, experimental d
 |---|---|
 | [CookWhat](https://github.com/Hyatin/CookWhat) | Edge AI-powered ingredient recognition and recipe recommendation system. |
 | [ChronoGestalt](https://github.com/Hyatin/ChronoGestalt) | Experimental research into perceived waiting time, progress feedback and human-computer interaction. |
-| GlottoFlux | Adaptive multilingual input and language-learning system, currently in development. |
+| [GlottoFlux](https://github.com/Hyatin/GlottoFlux) | Adaptive multilingual input and language-learning system, currently in development. |
 
 ### Live Demonstrations
 
